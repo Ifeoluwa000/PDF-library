@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student PDF Library</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>IFT302 PDF Library</h1>
+        <p>View and download Web Application Development course materials easily.</p>
+    </header>
+
+    <section class="search-section">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search for a PDF..."
+        >
+    </section>
+
+    <main>
+
+        <div id="pdfContainer" class="pdf-container">
+
+            <!-- PDF 1 -->
+            <div class="card">
+                <h2>IFT 302 Notes</h2>
+
+                <p><strong>Course:</strong> Web Development</p>
+
+                <p>
+                    Covers PHP, Servlets, JSP,
+                    Spring MVC and Django.
+                </p>
+
+                <div class="buttons">
+                    <button
+                        onclick="openPDF('pdfs/IFT302_PHP_Servlets_JSP_Spring_Django.pdf')">
+                        View
+                    </button>
+
+                    <a
+                        href="pdfs/IFT302_PHP_Servlets_JSP_Spring_Django.pdf"
+                        download>
+                        Download
+                    </a>
+                </div>
+            </div>
+
+            <!-- PDF 2 -->
+            <div class="card">
+                <h2>MySQL Notes</h2>
+
+                <p><strong>Course:</strong> Database</p>
+
+                <p>
+                    Learn SQL, tables, queries,
+                    joins and database concepts.
+                </p>
+
+                <div class="buttons">
+                    <button
+                        onclick="openPDF('pdfs/MySQL_Notes.pdf')">
+                        View
+                    </button>
+
+                    <a
+                        href="pdfs/MySQL_Notes.pdf"
+                        download>
+                        Download
+                    </a>
+                </div>
+            </div>
+
+            <!-- PDF 3 -->
+            <div class="card">
+                <h2>JavaScript Notes</h2>
+
+                <p><strong>Course:</strong> Programming</p>
+
+                <p>
+                    Variables, functions,
+                    DOM and events.
+                </p>
+
+                <div class="buttons">
+                    <button
+                        onclick="openPDF('pdfs/JavaScript_Essentials.pdf')">
+                        View
+                    </button>
+
+                    <a
+                        href="pdfs/JavaScript_Essentials.pdf"
+                        download>
+                        Download
+                    </a>
+                </div>
+            </div>
+
+            <!-- PDF 4 -->
+            <div class="card">
+                <h2>XML Notes</h2>
+
+                <p><strong>Course:</strong> Markup Language</p>
+
+                <p>
+                    Learn XML syntax,
+                    DTD and XML DOM.
+                </p>
+
+                <div class="buttons">
+                    <button
+                        onclick="openPDF('pdfs/XML_Basics.pdf')">
+                        View
+                    </button>
+
+                    <a
+                        href="pdfs/XML_Basics.pdf"
+                        download>
+                        Download
+                    </a>
+                </div>
+            </div>
+
+            <!-- PDF 5 -->
+            <div class="card">
+                <h2>jQuery Notes</h2>
+
+                <p><strong>Course:</strong> JavaScript Library</p>
+
+                <p>
+                    jQuery selectors,
+                    events and syntax.
+                </p>
+
+                <div class="buttons">
+                    <button
+                        onclick="openPDF('pdfs/jQuery_Introduction.pdf')">
+                        View
+                    </button>
+
+                    <a
+                        href="pdfs/jQuery_Introduction.pdf"
+                        download>
+                        Download
+                    </a>
+                </div>
+            </div>
+
+            <!-- PDF 6 -->
+            <div class="card">
+                <h2>WAP Notes</h2>
+
+                <p><strong>Course:</strong> Networking</p>
+
+                <p>
+                    Introduction to
+                    Wireless Application Protocol.
+                </p>
+
+                <div class="buttons">
+                    <button
+                        onclick="openPDF('pdfs/WAP_Wireless_Programming_Overview.pdf')">
+                        View
+                    </button>
+
+                    <a
+                        href="pdfs/WAP_Wireless_Programming_Overview.pdf"
+                        download>
+                        Download
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- PDF Viewer -->
+    <div id="viewer" class="viewer">
+        <div class="viewer-content">
+
+            <button id="closeBtn">
+                Close
+            </button>
+
+            <iframe
+                id="pdfFrame"
+                src="">
+            </iframe>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
